@@ -1,0 +1,35 @@
+.bg {
+    background-color: rgb(177, 169, 169);
+    text-align: center;
+   padding: 10px;
+}
+.bgm {
+    background-color: whitesmoke;
+    text-align: center;
+    
+}
+.hi {
+    text-align: center;
+    margin-right: 50px; 
+}
+.back {
+    background-color: white;
+    text-align: left;
+    
+}
+.t {
+    background-color: whitesmoke;
+    padding: 5px;
+   font-style: normal;
+   font-size: large;
+       border-left: 12px solid green;
+
+}
+.l {
+    color: #8c8c8c;
+     background-color: whitesmoke;
+    padding: 5px;
+   font-style: italic;
+   font-size: large;
+
+}
